@@ -1,6 +1,6 @@
-# 豆瓣 → Trakt TV Time
+# Douban to Trakt（TV Time ZIP）
 
-1.1.1 是一个 Tampermonkey 脚本：它按顺序收集豆瓣“已看”的全部分页，补全详情，将电影和电视剧合并生成一个可上传 Trakt TV Time importer 的 ZIP。脚本不调用 Trakt API，也不会自动修改 Trakt 账户。
+这是一个用于将豆瓣观影记录迁移至 Trakt 平台的 Tampermonkey 脚本：它按顺序收集豆瓣“已看”的全部分页，补全详情，将电影和电视剧合并生成一个可上传 Trakt TV Time importer 的 ZIP。脚本不调用 Trakt API，也不会自动修改 Trakt 账户。
 
 ## 安装与完整步骤
 
