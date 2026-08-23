@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Douban to Trakt（TV Time ZIP）
-// @namespace    https://github.com/local/douban2trakt
+// @namespace    https://github.com/RoyLaw/douban2trakt
 // @version      1.1.1
 // @description  从豆瓣“已看”全部分页生成可导入 Trakt TV Time 导入器的统一 ZIP；严格限速、可暂停、仅本地保存。
 // @match        https://movie.douban.com/mine*
